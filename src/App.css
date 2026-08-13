@@ -1,0 +1,30 @@
+/* App.css */
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background-color: var(--bg-primary);
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+/* Base utility for grid structures */
+.grid-container {
+  display: grid;
+  gap: 30px;
+}
+
+/* Media Query breakpoints for standard responsive layout grid adjustments */
+@media (max-width: 768px) {
+  section {
+    padding: 60px 16px;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+}
